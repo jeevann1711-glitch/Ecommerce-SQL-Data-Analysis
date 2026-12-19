@@ -1,0 +1,14 @@
+E-COMMERCE SQL DATASET
+Source: AI-assisted synthetic dataset created for the Task 3 academic/internship project, deterministic seed 42. This is not an externally collected or real company dataset.
+Period: January-November 2026. Currency: INR.
+
+Table row counts:
+customers: 200
+products: 48
+orders: 700
+order_items: 1410
+payments: 700
+
+Relationships: customers.customer_id -> orders.customer_id; orders.order_id -> order_items.order_id and payments.order_id; products.product_id -> order_items.product_id.
+
+Use ecommerce.db in DB Browser for SQLite, or ecommerce_database.sql to create the database in a new empty SQLite database. CSV files provide the corresponding source rows. All 30 SQL project queries are compatible with this dataset (SQLite 3.39+).

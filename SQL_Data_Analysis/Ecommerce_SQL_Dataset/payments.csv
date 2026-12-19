@@ -1,0 +1,701 @@
+﻿payment_id,order_id,payment_method,payment_status,amount
+1,1,Card,Paid,3198
+2,2,Net Banking,Paid,7796
+3,3,UPI,Pending,5344
+4,4,Card,Paid,3748
+5,5,Card,Paid,4398
+6,6,Card,Paid,897
+7,7,UPI,Paid,2798
+8,8,Cash on Delivery,Pending,3893
+9,9,UPI,Paid,1846
+10,10,Cash on Delivery,Refunded,4497
+11,11,Card,Refunded,4446
+12,12,Card,Paid,1098
+13,13,UPI,Paid,948
+14,14,Net Banking,Paid,1398
+15,15,Card,Refunded,9897
+16,16,Cash on Delivery,Paid,5596
+17,17,Card,Paid,9496
+18,18,Cash on Delivery,Paid,2698
+19,19,Net Banking,Pending,599
+20,20,Cash on Delivery,Paid,2498
+21,21,Cash on Delivery,Paid,4696
+22,22,Card,Refunded,3697
+23,23,UPI,Pending,3198
+24,24,Card,Paid,1298
+25,25,UPI,Refunded,6797
+26,26,Net Banking,Paid,2499
+27,27,Net Banking,Paid,998
+28,28,Card,Paid,699
+29,29,Card,Paid,3197
+30,30,Net Banking,Pending,2296
+31,31,Net Banking,Paid,3896
+32,32,Card,Paid,4497
+33,33,Net Banking,Paid,899
+34,34,Net Banking,Paid,2297
+35,35,Net Banking,Paid,2696
+36,36,UPI,Paid,12194
+37,37,Cash on Delivery,Paid,4098
+38,38,Cash on Delivery,Paid,3097
+39,39,Card,Paid,4298
+40,40,Card,Paid,1698
+41,41,UPI,Paid,9897
+42,42,Card,Paid,1697
+43,43,Net Banking,Paid,4597
+44,44,UPI,Paid,1798
+45,45,Net Banking,Paid,1697
+46,46,UPI,Paid,3598
+47,47,Cash on Delivery,Paid,2298
+48,48,Cash on Delivery,Paid,2798
+49,49,Card,Pending,899
+50,50,Cash on Delivery,Paid,11097
+51,51,Cash on Delivery,Paid,3396
+52,52,Cash on Delivery,Pending,1698
+53,53,UPI,Paid,3398
+54,54,UPI,Paid,799
+55,55,UPI,Paid,7597
+56,56,Card,Paid,1397
+57,57,Net Banking,Paid,7398
+58,58,Card,Pending,3898
+59,59,Card,Paid,2799
+60,60,Net Banking,Paid,7998
+61,61,Card,Refunded,3996
+62,62,Cash on Delivery,Paid,3499
+63,63,Cash on Delivery,Paid,2199
+64,64,Cash on Delivery,Paid,1898
+65,65,Net Banking,Paid,3695
+66,66,Cash on Delivery,Paid,2398
+67,67,UPI,Paid,8796
+68,68,UPI,Paid,1398
+69,69,Card,Paid,1198
+70,70,Card,Refunded,3296
+71,71,Card,Paid,9198
+72,72,Card,Paid,3297
+73,73,Cash on Delivery,Paid,1997
+74,74,Net Banking,Paid,1947
+75,75,Net Banking,Pending,499
+76,76,Cash on Delivery,Paid,3895
+77,77,Card,Paid,3198
+78,78,Net Banking,Pending,2297
+79,79,Cash on Delivery,Refunded,1598
+80,80,UPI,Paid,799
+81,81,Cash on Delivery,Paid,1598
+82,82,UPI,Paid,697
+83,83,Net Banking,Paid,499
+84,84,Card,Paid,2598
+85,85,Cash on Delivery,Paid,1248
+86,86,Cash on Delivery,Refunded,499
+87,87,UPI,Paid,3997
+88,88,Card,Paid,7797
+89,89,Cash on Delivery,Paid,749
+90,90,Cash on Delivery,Paid,8695
+91,91,UPI,Paid,6297
+92,92,Cash on Delivery,Paid,2295
+93,93,Net Banking,Paid,1698
+94,94,Cash on Delivery,Paid,2499
+95,95,Cash on Delivery,Paid,3396
+96,96,Net Banking,Paid,3097
+97,97,Cash on Delivery,Paid,2297
+98,98,Cash on Delivery,Paid,2198
+99,99,Card,Paid,1299
+100,100,Card,Pending,1299
+101,101,Card,Paid,1397
+102,102,Card,Refunded,499
+103,103,UPI,Paid,1799
+104,104,UPI,Paid,3498
+105,105,Net Banking,Pending,1899
+106,106,Net Banking,Paid,1148
+107,107,Cash on Delivery,Paid,499
+108,108,Card,Paid,748
+109,109,Net Banking,Paid,1998
+110,110,UPI,Paid,599
+111,111,Cash on Delivery,Paid,1897
+112,112,Net Banking,Refunded,6746
+113,113,UPI,Paid,4997
+114,114,Cash on Delivery,Paid,2799
+115,115,Card,Paid,1899
+116,116,Cash on Delivery,Paid,1398
+117,117,UPI,Paid,3499
+118,118,UPI,Paid,1648
+119,119,Net Banking,Paid,1248
+120,120,Card,Paid,4396
+121,121,UPI,Paid,1698
+122,122,Net Banking,Paid,10595
+123,123,UPI,Refunded,499
+124,124,UPI,Paid,3299
+125,125,Card,Refunded,1098
+126,126,Net Banking,Paid,3598
+127,127,Net Banking,Pending,1598
+128,128,Net Banking,Paid,299
+129,129,UPI,Paid,998
+130,130,Card,Paid,2747
+131,131,Net Banking,Paid,3396
+132,132,UPI,Paid,2998
+133,133,Cash on Delivery,Paid,299
+134,134,Net Banking,Paid,1098
+135,135,UPI,Pending,1996
+136,136,Card,Paid,1499
+137,137,Cash on Delivery,Paid,499
+138,138,Net Banking,Paid,3347
+139,139,Net Banking,Paid,5047
+140,140,Net Banking,Paid,4197
+141,141,Card,Pending,10392
+142,142,Cash on Delivery,Paid,2696
+143,143,Cash on Delivery,Paid,3246
+144,144,UPI,Paid,2098
+145,145,Card,Paid,599
+146,146,Card,Paid,599
+147,147,Net Banking,Paid,4298
+148,148,UPI,Paid,799
+149,149,Cash on Delivery,Paid,449
+150,150,UPI,Paid,848
+151,151,UPI,Paid,998
+152,152,Cash on Delivery,Paid,499
+153,153,Card,Paid,9995
+154,154,Card,Pending,1299
+155,155,Card,Paid,1198
+156,156,Net Banking,Paid,6196
+157,157,Net Banking,Paid,848
+158,158,UPI,Pending,2499
+159,159,UPI,Paid,3748
+160,160,Card,Paid,4798
+161,161,UPI,Paid,2797
+162,162,Net Banking,Paid,2048
+163,163,Net Banking,Paid,2799
+164,164,Card,Paid,4095
+165,165,Cash on Delivery,Refunded,5694
+166,166,Card,Paid,3299
+167,167,Net Banking,Paid,499
+168,168,Cash on Delivery,Paid,1198
+169,169,UPI,Paid,1496
+170,170,Card,Paid,699
+171,171,Cash on Delivery,Refunded,2199
+172,172,UPI,Pending,898
+173,173,UPI,Pending,799
+174,174,Cash on Delivery,Paid,7097
+175,175,Cash on Delivery,Refunded,499
+176,176,Cash on Delivery,Paid,5797
+177,177,Net Banking,Paid,2598
+178,178,Cash on Delivery,Paid,649
+179,179,Card,Paid,2598
+180,180,Card,Paid,2197
+181,181,Net Banking,Paid,3299
+182,182,Card,Paid,699
+183,183,Net Banking,Paid,598
+184,184,Net Banking,Refunded,998
+185,185,Cash on Delivery,Paid,1798
+186,186,UPI,Paid,3795
+187,187,Cash on Delivery,Paid,2347
+188,188,Cash on Delivery,Paid,2596
+189,189,UPI,Paid,1897
+190,190,Net Banking,Pending,7697
+191,191,Net Banking,Paid,3098
+192,192,UPI,Paid,1397
+193,193,Cash on Delivery,Paid,2945
+194,194,Cash on Delivery,Pending,1499
+195,195,Cash on Delivery,Paid,1597
+196,196,Cash on Delivery,Paid,2396
+197,197,Card,Paid,1248
+198,198,Card,Paid,699
+199,199,Net Banking,Refunded,6999
+200,200,Net Banking,Paid,9895
+201,201,Card,Pending,4497
+202,202,Card,Refunded,2799
+203,203,UPI,Paid,3498
+204,204,Card,Pending,2097
+205,205,Cash on Delivery,Paid,3448
+206,206,UPI,Paid,2297
+207,207,UPI,Paid,1598
+208,208,UPI,Paid,1299
+209,209,Card,Paid,2199
+210,210,Card,Refunded,5496
+211,211,Net Banking,Paid,698
+212,212,UPI,Paid,2197
+213,213,Cash on Delivery,Refunded,599
+214,214,Net Banking,Paid,2697
+215,215,Card,Paid,6497
+216,216,Card,Paid,6595
+217,217,Net Banking,Pending,3096
+218,218,Card,Pending,2495
+219,219,Cash on Delivery,Paid,2945
+220,220,UPI,Paid,1899
+221,221,UPI,Paid,299
+222,222,UPI,Paid,399
+223,223,Card,Paid,2096
+224,224,Card,Paid,998
+225,225,Net Banking,Paid,998
+226,226,Net Banking,Paid,499
+227,227,Net Banking,Paid,5497
+228,228,UPI,Paid,1498
+229,229,UPI,Paid,299
+230,230,UPI,Paid,2096
+231,231,Card,Pending,1198
+232,232,Net Banking,Paid,2397
+233,233,Card,Pending,1198
+234,234,Net Banking,Paid,3398
+235,235,Net Banking,Paid,2897
+236,236,UPI,Paid,599
+237,237,Card,Refunded,8196
+238,238,Net Banking,Paid,998
+239,239,Net Banking,Paid,4998
+240,240,Cash on Delivery,Paid,1299
+241,241,Card,Paid,4596
+242,242,Net Banking,Refunded,1498
+243,243,Cash on Delivery,Paid,449
+244,244,Cash on Delivery,Pending,9396
+245,245,UPI,Paid,599
+246,246,Net Banking,Paid,2945
+247,247,Cash on Delivery,Paid,899
+248,248,Net Banking,Paid,299
+249,249,UPI,Paid,9795
+250,250,Card,Paid,1399
+251,251,Cash on Delivery,Paid,1499
+252,252,Cash on Delivery,Paid,998
+253,253,UPI,Paid,2398
+254,254,Cash on Delivery,Pending,3598
+255,255,Cash on Delivery,Paid,2398
+256,256,Net Banking,Paid,1998
+257,257,Card,Paid,5443
+258,258,Net Banking,Pending,799
+259,259,Net Banking,Paid,1998
+260,260,Net Banking,Paid,3398
+261,261,Card,Paid,1198
+262,262,Net Banking,Paid,2347
+263,263,Cash on Delivery,Pending,2296
+264,264,Card,Paid,3394
+265,265,Net Banking,Paid,1796
+266,266,Cash on Delivery,Refunded,599
+267,267,UPI,Paid,1448
+268,268,Card,Paid,1299
+269,269,Card,Paid,1748
+270,270,Net Banking,Paid,798
+271,271,UPI,Paid,1399
+272,272,UPI,Refunded,799
+273,273,Card,Paid,1996
+274,274,Cash on Delivery,Paid,2998
+275,275,Net Banking,Paid,499
+276,276,Cash on Delivery,Refunded,10895
+277,277,Net Banking,Paid,998
+278,278,Card,Paid,199
+279,279,Net Banking,Paid,1299
+280,280,Cash on Delivery,Paid,1198
+281,281,Cash on Delivery,Paid,1846
+282,282,Net Banking,Paid,4747
+283,283,Cash on Delivery,Paid,4197
+284,284,Net Banking,Pending,998
+285,285,Cash on Delivery,Refunded,499
+286,286,Net Banking,Paid,998
+287,287,Cash on Delivery,Refunded,299
+288,288,Net Banking,Paid,1599
+289,289,Net Banking,Paid,599
+290,290,Net Banking,Paid,699
+291,291,Net Banking,Paid,1598
+292,292,Card,Refunded,2348
+293,293,Card,Refunded,2896
+294,294,UPI,Paid,7448
+295,295,UPI,Paid,299
+296,296,UPI,Pending,1098
+297,297,Card,Refunded,499
+298,298,Card,Paid,1248
+299,299,UPI,Paid,699
+300,300,Cash on Delivery,Paid,2298
+301,301,Cash on Delivery,Paid,748
+302,302,Cash on Delivery,Refunded,8894
+303,303,UPI,Refunded,998
+304,304,Net Banking,Paid,6998
+305,305,Cash on Delivery,Paid,2047
+306,306,Net Banking,Paid,599
+307,307,Card,Paid,2798
+308,308,Cash on Delivery,Refunded,399
+309,309,Card,Paid,5396
+310,310,UPI,Paid,2199
+311,311,UPI,Paid,1947
+312,312,UPI,Paid,3498
+313,313,Card,Paid,6496
+314,314,UPI,Refunded,15696
+315,315,Net Banking,Paid,22844
+316,316,Card,Paid,1299
+317,317,Card,Paid,1698
+318,318,Cash on Delivery,Paid,899
+319,319,UPI,Refunded,5796
+320,320,UPI,Paid,2696
+321,321,Card,Paid,199
+322,322,Card,Refunded,2397
+323,323,Cash on Delivery,Paid,3299
+324,324,Cash on Delivery,Paid,3547
+325,325,UPI,Paid,2248
+326,326,Card,Pending,1398
+327,327,Card,Paid,1899
+328,328,UPI,Paid,2098
+329,329,Cash on Delivery,Paid,4196
+330,330,Net Banking,Paid,199
+331,331,Cash on Delivery,Paid,798
+332,332,Net Banking,Paid,2198
+333,333,UPI,Paid,1846
+334,334,Net Banking,Paid,2097
+335,335,Net Banking,Paid,1399
+336,336,Card,Paid,3299
+337,337,Card,Paid,8395
+338,338,Card,Paid,2998
+339,339,Card,Paid,2897
+340,340,Cash on Delivery,Paid,4895
+341,341,Net Banking,Paid,7844
+342,342,Net Banking,Paid,3299
+343,343,Cash on Delivery,Paid,699
+344,344,Net Banking,Paid,3398
+345,345,UPI,Paid,15196
+346,346,Cash on Delivery,Paid,2248
+347,347,UPI,Paid,1597
+348,348,Net Banking,Paid,899
+349,349,Net Banking,Paid,698
+350,350,UPI,Paid,1198
+351,351,UPI,Paid,3597
+352,352,Cash on Delivery,Paid,14495
+353,353,Net Banking,Paid,1498
+354,354,Cash on Delivery,Paid,1998
+355,355,Cash on Delivery,Paid,3297
+356,356,Cash on Delivery,Paid,1299
+357,357,Card,Paid,3498
+358,358,Card,Paid,1497
+359,359,Card,Paid,2795
+360,360,Card,Paid,5496
+361,361,Net Banking,Refunded,3896
+362,362,UPI,Paid,3098
+363,363,Net Banking,Paid,1198
+364,364,Net Banking,Paid,3798
+365,365,UPI,Refunded,8196
+366,366,UPI,Paid,1598
+367,367,UPI,Pending,2198
+368,368,Card,Refunded,2496
+369,369,UPI,Paid,898
+370,370,Cash on Delivery,Paid,4097
+371,371,Net Banking,Paid,2499
+372,372,Cash on Delivery,Pending,1697
+373,373,Card,Paid,199
+374,374,UPI,Paid,899
+375,375,Cash on Delivery,Paid,15897
+376,376,Net Banking,Refunded,2696
+377,377,Cash on Delivery,Paid,1098
+378,378,Cash on Delivery,Paid,1598
+379,379,Net Banking,Paid,4497
+380,380,Card,Paid,1498
+381,381,Card,Paid,2498
+382,382,Card,Paid,599
+383,383,Cash on Delivery,Paid,1499
+384,384,Card,Paid,8396
+385,385,Card,Paid,5297
+386,386,Cash on Delivery,Paid,3996
+387,387,Card,Paid,749
+388,388,Net Banking,Paid,2497
+389,389,Card,Paid,3147
+390,390,Cash on Delivery,Paid,499
+391,391,Net Banking,Paid,5944
+392,392,UPI,Paid,15195
+393,393,UPI,Paid,2297
+394,394,Net Banking,Paid,1648
+395,395,Cash on Delivery,Paid,899
+396,396,Card,Paid,1397
+397,397,UPI,Paid,1798
+398,398,UPI,Paid,6896
+399,399,UPI,Paid,9795
+400,400,UPI,Refunded,1098
+401,401,Cash on Delivery,Paid,998
+402,402,Cash on Delivery,Paid,2097
+403,403,Card,Paid,5498
+404,404,Card,Paid,3847
+405,405,Card,Paid,2298
+406,406,Net Banking,Paid,2348
+407,407,Net Banking,Paid,9196
+408,408,Net Banking,Pending,6999
+409,409,Cash on Delivery,Paid,948
+410,410,UPI,Paid,699
+411,411,Cash on Delivery,Pending,998
+412,412,Net Banking,Paid,2397
+413,413,Cash on Delivery,Paid,998
+414,414,Net Banking,Paid,3299
+415,415,Card,Paid,699
+416,416,Card,Paid,2997
+417,417,Card,Paid,948
+418,418,Cash on Delivery,Paid,1899
+419,419,Cash on Delivery,Paid,6296
+420,420,Cash on Delivery,Paid,2097
+421,421,Card,Paid,2798
+422,422,Cash on Delivery,Paid,2496
+423,423,UPI,Paid,599
+424,424,Net Banking,Paid,4996
+425,425,Cash on Delivery,Paid,7498
+426,426,Net Banking,Paid,8795
+427,427,Card,Paid,1098
+428,428,UPI,Pending,2799
+429,429,Cash on Delivery,Paid,3299
+430,430,UPI,Paid,1198
+431,431,Cash on Delivery,Paid,1597
+432,432,Net Banking,Paid,299
+433,433,Net Banking,Refunded,2097
+434,434,Card,Pending,1899
+435,435,Cash on Delivery,Paid,5995
+436,436,UPI,Paid,499
+437,437,Card,Pending,2698
+438,438,Cash on Delivery,Paid,2247
+439,439,Net Banking,Paid,4195
+440,440,UPI,Paid,2798
+441,441,UPI,Refunded,998
+442,442,Card,Paid,4398
+443,443,Cash on Delivery,Refunded,799
+444,444,Net Banking,Paid,1899
+445,445,Card,Paid,499
+446,446,UPI,Paid,2199
+447,447,Card,Paid,1299
+448,448,Cash on Delivery,Paid,499
+449,449,Card,Paid,1698
+450,450,Cash on Delivery,Paid,11095
+451,451,UPI,Paid,1248
+452,452,Card,Paid,998
+453,453,Card,Paid,3597
+454,454,Card,Paid,2994
+455,455,Card,Paid,7596
+456,456,Net Banking,Paid,2297
+457,457,UPI,Paid,599
+458,458,UPI,Paid,2298
+459,459,UPI,Paid,1297
+460,460,Cash on Delivery,Pending,699
+461,461,Card,Refunded,499
+462,462,UPI,Paid,3299
+463,463,Card,Paid,299
+464,464,Card,Paid,999
+465,465,Net Banking,Paid,6798
+466,466,Net Banking,Paid,5997
+467,467,Card,Paid,998
+468,468,UPI,Paid,2897
+469,469,UPI,Refunded,1498
+470,470,Net Banking,Paid,798
+471,471,Net Banking,Refunded,7897
+472,472,UPI,Paid,1797
+473,473,UPI,Paid,1899
+474,474,UPI,Paid,1697
+475,475,Cash on Delivery,Paid,599
+476,476,Cash on Delivery,Paid,2197
+477,477,Card,Paid,11097
+478,478,UPI,Paid,1198
+479,479,UPI,Paid,2898
+480,480,Card,Paid,8146
+481,481,Card,Paid,4247
+482,482,UPI,Paid,5697
+483,483,UPI,Paid,1798
+484,484,Card,Paid,1497
+485,485,UPI,Paid,2498
+486,486,Net Banking,Pending,1397
+487,487,Cash on Delivery,Pending,3097
+488,488,Cash on Delivery,Paid,899
+489,489,UPI,Paid,599
+490,490,Cash on Delivery,Paid,2799
+491,491,Card,Paid,5495
+492,492,Net Banking,Paid,1599
+493,493,Net Banking,Refunded,4192
+494,494,Card,Refunded,6999
+495,495,Net Banking,Paid,3495
+496,496,Cash on Delivery,Paid,499
+497,497,Cash on Delivery,Paid,1399
+498,498,Card,Paid,1098
+499,499,Card,Paid,5195
+500,500,Net Banking,Paid,1248
+501,501,UPI,Refunded,699
+502,502,Cash on Delivery,Paid,2048
+503,503,Cash on Delivery,Paid,1797
+504,504,Card,Paid,3346
+505,505,Card,Paid,1097
+506,506,Net Banking,Paid,1399
+507,507,Cash on Delivery,Paid,3045
+508,508,UPI,Paid,599
+509,509,Net Banking,Pending,399
+510,510,Cash on Delivery,Paid,1447
+511,511,Net Banking,Paid,3546
+512,512,Card,Refunded,1398
+513,513,Card,Paid,1499
+514,514,Cash on Delivery,Paid,1398
+515,515,Net Banking,Paid,1598
+516,516,Cash on Delivery,Paid,1297
+517,517,Net Banking,Paid,4098
+518,518,UPI,Paid,8296
+519,519,Card,Paid,749
+520,520,UPI,Paid,5296
+521,521,UPI,Paid,1399
+522,522,Net Banking,Paid,5595
+523,523,Net Banking,Paid,1148
+524,524,UPI,Paid,3347
+525,525,Net Banking,Paid,7097
+526,526,Net Banking,Paid,1797
+527,527,Cash on Delivery,Paid,5296
+528,528,UPI,Paid,4547
+529,529,Cash on Delivery,Paid,2098
+530,530,Cash on Delivery,Paid,6596
+531,531,Card,Paid,5298
+532,532,Card,Paid,1798
+533,533,Card,Paid,1148
+534,534,Net Banking,Paid,2697
+535,535,UPI,Paid,6999
+536,536,Net Banking,Paid,4497
+537,537,UPI,Paid,2447
+538,538,Card,Paid,2397
+539,539,Net Banking,Paid,799
+540,540,Card,Paid,699
+541,541,Cash on Delivery,Paid,3096
+542,542,Cash on Delivery,Paid,2297
+543,543,Cash on Delivery,Paid,3498
+544,544,Card,Paid,7296
+545,545,Card,Paid,798
+546,546,Net Banking,Paid,598
+547,547,UPI,Refunded,1497
+548,548,UPI,Paid,3996
+549,549,Card,Paid,1798
+550,550,Net Banking,Paid,1048
+551,551,Cash on Delivery,Paid,798
+552,552,Card,Paid,1098
+553,553,Net Banking,Paid,1299
+554,554,Cash on Delivery,Paid,899
+555,555,Cash on Delivery,Paid,1499
+556,556,Cash on Delivery,Paid,2497
+557,557,Card,Refunded,3499
+558,558,Cash on Delivery,Paid,749
+559,559,Card,Paid,1298
+560,560,Cash on Delivery,Refunded,3898
+561,561,Cash on Delivery,Pending,1899
+562,562,Cash on Delivery,Refunded,7498
+563,563,UPI,Paid,897
+564,564,Cash on Delivery,Paid,3998
+565,565,Cash on Delivery,Pending,11993
+566,566,Card,Refunded,2098
+567,567,Card,Paid,2946
+568,568,Card,Paid,2844
+569,569,UPI,Paid,7797
+570,570,Card,Paid,2297
+571,571,UPI,Paid,2296
+572,572,Net Banking,Refunded,898
+573,573,Card,Paid,5197
+574,574,Net Banking,Refunded,4094
+575,575,UPI,Pending,1048
+576,576,UPI,Paid,2847
+577,577,UPI,Paid,3798
+578,578,Card,Paid,1898
+579,579,Card,Paid,998
+580,580,UPI,Paid,3948
+581,581,Cash on Delivery,Paid,3997
+582,582,UPI,Refunded,599
+583,583,UPI,Paid,12393
+584,584,Net Banking,Paid,2897
+585,585,Card,Paid,2996
+586,586,Net Banking,Paid,2596
+587,587,Net Banking,Paid,1198
+588,588,UPI,Paid,2995
+589,589,UPI,Paid,2647
+590,590,Cash on Delivery,Paid,2446
+591,591,UPI,Paid,3997
+592,592,Card,Paid,1697
+593,593,Cash on Delivery,Paid,1299
+594,594,Card,Paid,1395
+595,595,Net Banking,Refunded,1598
+596,596,UPI,Paid,5447
+597,597,Card,Paid,3595
+598,598,Cash on Delivery,Paid,1499
+599,599,UPI,Paid,2647
+600,600,Card,Paid,1198
+601,601,Card,Paid,4095
+602,602,UPI,Paid,6446
+603,603,Card,Paid,3398
+604,604,Cash on Delivery,Paid,2648
+605,605,Card,Paid,998
+606,606,Net Banking,Paid,1898
+607,607,Net Banking,Paid,3448
+608,608,UPI,Paid,3798
+609,609,Net Banking,Paid,2897
+610,610,Cash on Delivery,Paid,1397
+611,611,Card,Paid,599
+612,612,UPI,Paid,699
+613,613,Card,Paid,1998
+614,614,Net Banking,Paid,798
+615,615,Net Banking,Paid,4698
+616,616,UPI,Paid,3548
+617,617,UPI,Paid,8897
+618,618,Card,Paid,399
+619,619,Cash on Delivery,Paid,3596
+620,620,UPI,Paid,5497
+621,621,Net Banking,Paid,4998
+622,622,Card,Paid,998
+623,623,Card,Refunded,4997
+624,624,Net Banking,Pending,499
+625,625,Net Banking,Paid,7595
+626,626,UPI,Paid,2347
+627,627,Cash on Delivery,Paid,2498
+628,628,UPI,Paid,2398
+629,629,Net Banking,Paid,1898
+630,630,UPI,Paid,10195
+631,631,UPI,Paid,4998
+632,632,Cash on Delivery,Paid,1399
+633,633,Card,Paid,5598
+634,634,UPI,Paid,7995
+635,635,Cash on Delivery,Paid,3197
+636,636,Net Banking,Paid,3299
+637,637,Net Banking,Pending,7797
+638,638,Cash on Delivery,Paid,1248
+639,639,UPI,Paid,1399
+640,640,Card,Paid,2597
+641,641,Cash on Delivery,Paid,3497
+642,642,Card,Paid,299
+643,643,Card,Paid,299
+644,644,Net Banking,Paid,3696
+645,645,Cash on Delivery,Paid,3499
+646,646,Card,Paid,1299
+647,647,Card,Paid,599
+648,648,UPI,Refunded,2997
+649,649,Net Banking,Paid,4895
+650,650,Net Banking,Refunded,16495
+651,651,UPI,Pending,1798
+652,652,Cash on Delivery,Pending,1299
+653,653,Net Banking,Paid,5596
+654,654,Net Banking,Paid,4896
+655,655,Net Banking,Paid,8296
+656,656,UPI,Paid,3196
+657,657,UPI,Paid,6998
+658,658,Card,Paid,699
+659,659,Cash on Delivery,Paid,1797
+660,660,Cash on Delivery,Paid,3598
+661,661,Net Banking,Paid,1697
+662,662,Cash on Delivery,Paid,5598
+663,663,Net Banking,Paid,898
+664,664,UPI,Paid,3098
+665,665,UPI,Paid,6096
+666,666,Cash on Delivery,Paid,8298
+667,667,UPI,Paid,1398
+668,668,UPI,Paid,2997
+669,669,UPI,Refunded,2499
+670,670,Cash on Delivery,Paid,1698
+671,671,Net Banking,Paid,1798
+672,672,Net Banking,Paid,449
+673,673,UPI,Paid,2697
+674,674,Card,Refunded,4598
+675,675,Net Banking,Refunded,14697
+676,676,Card,Paid,449
+677,677,Net Banking,Paid,1796
+678,678,UPI,Paid,1598
+679,679,UPI,Paid,1497
+680,680,Card,Paid,698
+681,681,Net Banking,Refunded,1448
+682,682,Cash on Delivery,Paid,1897
+683,683,UPI,Refunded,5698
+684,684,Net Banking,Paid,1747
+685,685,UPI,Paid,15296
+686,686,Cash on Delivery,Paid,2798
+687,687,UPI,Paid,8394
+688,688,Net Banking,Paid,1247
+689,689,Card,Paid,2998
+690,690,Net Banking,Paid,1298
+691,691,UPI,Paid,12095
+692,692,Cash on Delivery,Paid,3299
+693,693,Cash on Delivery,Paid,2498
+694,694,Cash on Delivery,Paid,699
+695,695,Cash on Delivery,Paid,6796
+696,696,Card,Paid,10593
+697,697,UPI,Refunded,4997
+698,698,UPI,Paid,499
+699,699,UPI,Paid,1399
+700,700,Cash on Delivery,Paid,5194

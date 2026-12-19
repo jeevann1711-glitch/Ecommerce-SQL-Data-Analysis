@@ -1,0 +1,49 @@
+﻿product_id,product_name,category,price
+1,Wireless Earbuds,Electronics,1899
+2,Bluetooth Speaker,Electronics,2499
+3,Power Bank,Electronics,999
+4,Smartwatch,Electronics,3499
+5,USB-C Hub,Electronics,1299
+6,Keyboard,Electronics,1599
+7,Mouse,Electronics,699
+8,Webcam,Electronics,2199
+9,Mixing Bowl Set,Home & Kitchen,499
+10,Water Bottle,Home & Kitchen,599
+11,Coffee Maker,Home & Kitchen,3299
+12,Cookware Set,Home & Kitchen,2799
+13,Desk Lamp,Home & Kitchen,1299
+14,Storage Box,Home & Kitchen,399
+15,Air Fryer,Home & Kitchen,6999
+16,Electric Kettle,Home & Kitchen,1799
+17,Cotton T-Shirt,Fashion,599
+18,Denim Jeans,Fashion,1399
+19,Sneakers,Fashion,2499
+20,Backpack,Fashion,1499
+21,Sunglasses,Fashion,799
+22,Hoodie,Fashion,1299
+23,Wallet,Fashion,499
+24,Sports Cap,Fashion,399
+25,Python Basics,Books,499
+26,SQL Handbook,Books,699
+27,Data Analytics Guide,Books,899
+28,Business Writing,Books,449
+29,Statistics Workbook,Books,749
+30,Machine Learning Intro,Books,1299
+31,Excel Guide,Books,599
+32,Design Thinking,Books,799
+33,Face Wash,Beauty,299
+34,Shampoo,Beauty,449
+35,Moisturizer,Beauty,599
+36,Sunscreen,Beauty,699
+37,Lip Balm,Beauty,199
+38,Hair Serum,Beauty,499
+39,Hand Cream,Beauty,299
+40,Body Lotion,Beauty,399
+41,Yoga Mat,Sports,799
+42,Resistance Bands,Sports,499
+43,Cricket Bat,Sports,1899
+44,Skipping Rope,Sports,299
+45,Football,Sports,899
+46,Training Gloves,Sports,649
+47,Badminton Racket,Sports,1299
+48,Gym Bag,Sports,999
